@@ -1,0 +1,17 @@
+---
+version: 1
+overrides:
+  _includes/plugins/al_charts_scripts.liquid:
+    owner: al_folio_core
+    gem_version: 1.0.15
+    upstream_path: _includes/plugins/al_charts_scripts.liquid
+    upstream_sha256: 9bea99657ac2a8cbe2d8221743b949fc15fbceafc0b9c5b0d81932ccd3ce65c2
+    local_sha256: a4acc4197d9490046c32cb39610bdb8b817aef3525c7021331e7e2dba1b21a39
+    acknowledged_at: "2026-12-06"
+  assets/css/main.scss:
+    owner: al_folio_core
+    gem_version: 1.0.15
+    upstream_path: assets/css/main.scss
+    upstream_sha256: 437c6c911c596391413e435dc0ea7095e682e85c572c1fd3fff69f9597455b3e
+    local_sha256: 37abf001f3eb833148b5471dc332e1e8090f90fe522eea9344ebfc50b9e364e6
+    acknowledged_at: "2026-12-06"

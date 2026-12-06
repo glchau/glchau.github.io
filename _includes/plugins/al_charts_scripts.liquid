@@ -1,0 +1,14 @@
+{% comment %}
+  Vega-Embed already bundles its CSP-safe interpreter. Load the site shim after
+  Vega-Embed and before the gem's setup script so initial render and theme changes
+  both use it. Keep every other chart asset delegated to al_charts.
+{% endcomment %}
+{% capture chart_scripts %}{% al_charts_scripts %}{% endcapture %}
+{% if page.chart.vega_lite %}
+  {% assign vega_setup_url = '/assets/al_charts/js/vega-setup.js' | relative_url %}
+  {% capture vega_setup %}<script defer src="{{ vega_setup_url }}" type="text/javascript"></script>{% endcapture %}
+  {% capture csp_vega_setup %}<script defer src="{{ '/assets/js/vega-csp.js' | relative_url }}"></script>{{ vega_setup }}{% endcapture %}
+  {{ chart_scripts | replace: vega_setup, csp_vega_setup }}
+{% else %}
+  {{ chart_scripts }}
+{% endif %}

@@ -1,30 +1,22 @@
 ---
-layout: default
+layout: page
 permalink: /cv/
 title: cv
 nav: true
 nav_order: 5
-cv_pdf: cv.pdf
+cv_pdf: /assets/pdf/cv.pdf
 description: Geeling Chau's CV
 ---
 
+<p><a href="{{ page.cv_pdf | relative_url }}" target="_blank" rel="noopener noreferrer">Download my CV (PDF)</a></p>
 
-<html>
-    <div class="post">
-        <header class="post-header">
-        <h1 class="post-title">
-            {{ page.title }}
-            {% if page.cv_pdf %}
-            <a
-                href="{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url}}"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="float-right"
-                ><i class="fa-solid fa-file-pdf"></i
-            ></a>
-            {% endif %}
-        </h1>
-        </header>
-        <object data="{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url }}#toolbar=1&navpanes=0" style="min-height:100vh;width:100%" type='application/pdf'/>
-    </div>
-</html>
+<object
+data="{{ page.cv_pdf | relative_url }}#toolbar=1&navpanes=0"
+type="application/pdf"
+aria-label="Geeling Chau's CV"
+style="width: 100%; height: 80vh; min-height: 32rem;"
+
+>
+
+  <p><a href="{{ page.cv_pdf | relative_url }}">Open my CV (PDF)</a> if your browser cannot display the embedded document.</p>
+</object>

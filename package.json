@@ -1,6 +1,14 @@
 {
+  "scripts": {
+    "lint:prettier": "prettier . --check",
+    "test:visual": "playwright test --config test/site/playwright.config.js"
+  },
   "devDependencies": {
-    "@shopify/prettier-plugin-liquid": "1.4.0",
-    "prettier": "3.1.1"
+    "@playwright/test": "^1.56.1",
+    "@shopify/prettier-plugin-liquid": "^1.10.0",
+    "pixelmatch": "^7.1.0",
+    "pngjs": "^7.0.0",
+    "prettier": "^3.8.0",
+    "purgecss": "9.1.0"
   }
 }
