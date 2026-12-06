@@ -4,7 +4,7 @@ This site migrates from `master` at `a6ecf329aa32044872ad497ad5ece84bb32a0303` t
 
 ## Preserved content
 
-The bibliography, social accounts, portrait, CV PDF, biography, navigation choices, and existing routes are preserved. The source bibliography, social-data file, portrait, and CV PDF are byte-for-byte identical to the original branch. Existing content collections remain; no new upstream demo posts or teaching courses are added.
+The bibliography, social accounts, portrait, CV PDF, biography, navigation choices, and existing routes are preserved. At the migration commit, the source bibliography, social-data file, portrait, and CV PDF were byte-for-byte identical to the original branch. Subsequent publication updates are separate commits. Existing content collections remain; no new upstream demo posts or teaching courses are added.
 
 The CV continues to embed `assets/pdf/cv.pdf`. Its page now uses valid HTML and includes a visible download link plus fallback text. Home-page announcements and latest posts stay disabled.
 

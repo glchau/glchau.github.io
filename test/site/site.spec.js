@@ -51,6 +51,12 @@ for (const route of routes) {
 test("preserves selected papers, social accounts, portrait, and primary navigation", async ({ page }) => {
   await page.goto("/", { waitUntil: "domcontentloaded" });
   await expect(page.locator(".bibliography > li")).toHaveCount(3);
+  const selected = page.locator(".bibliography");
+  await expect(selected).toContainText("iMINDBench: iEEG Multi-Institution Neural Decoding Benchmark");
+  await expect(selected).toContainText("Population Transformer: Learning Population-level Representations of Neural Activity");
+  await expect(selected).toContainText("Generalizability Under Sensor Failure:");
+  await expect(selected).not.toContainText("Learning Time-Scale Invariant Population-Level Neural Representations");
+  await expect(selected.locator('a[href="https://imindbench.github.io/"]')).toHaveCount(1);
   await expect(page.locator('img[src*="prof_pic"]')).toBeVisible();
   expect(await page.locator('img[src*="prof_pic"]').evaluate((img) => img.complete && img.naturalWidth > 0)).toBe(true);
   for (const href of ["https://github.com/glchau", "https://www.linkedin.com/in/geeling", "https://bsky.app/profile/geelingc.bsky.social"]) {
@@ -68,7 +74,19 @@ test("preserves selected papers, social accounts, portrait, and primary navigati
 
 test("preserves all publication entries and research links", async ({ page }) => {
   await page.goto("/publications/", { waitUntil: "domcontentloaded" });
-  await expect(page.locator(".bibliography > li")).toHaveCount(9);
+  await expect(page.locator(".bibliography > li")).toHaveCount(11);
+  await expect(page.getByText("iMINDBench: iEEG Multi-Institution Neural Decoding Benchmark", { exact: true })).toBeVisible();
+  await expect(
+    page.getByText("Device Passport: Enabling Spatio-Temporal Pretrained Models to Generalize Across Input Layouts", { exact: true })
+  ).toBeVisible();
+  await expect(page.getByText("Learning Time-Scale Invariant Population-Level Neural Representations", { exact: true })).toBeVisible();
+  await expect(page.locator('a[href$="arxiv.org/abs/2609.18104"]')).toHaveCount(1);
+  await expect(page.locator('a[href$="arxiv.org/abs/2607.00249"]')).toHaveCount(1);
+  await expect(page.locator('a[href="https://doi.org/10.1523/JNEUROSCI.2340-24.2025"]')).toHaveCount(2);
+  const neuroprobe = page
+    .locator(".bibliography > li")
+    .filter({ hasText: "Neuroprobe: Evaluating Intracranial Brain Responses to Naturalistic Stimuli" });
+  await expect(neuroprobe.locator(".author")).toContainText("Geeling Chau");
   await expect(page.getByText("Population Transformer: Learning Population-level Representations of Neural Activity", { exact: true })).toBeVisible();
   await expect(page.locator('a[href$="arxiv.org/abs/2406.03044"]')).toHaveCount(1);
   await expect(page.locator('a[href="https://github.com/czlwang/PopulationTransformer"]')).toHaveCount(1);
