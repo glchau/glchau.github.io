@@ -1,0 +1,1 @@
+(()=>{const e=window.vegaEmbed,a=(a,d,n={})=>e(a,d,{...n,ast:!0});Object.assign(a,e),window.vegaEmbed=a})();
