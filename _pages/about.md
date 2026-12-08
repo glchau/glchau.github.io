@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='https://www.caltech.edu/'>PhD Student @ Caltech</a>. ML for Neurotech
+subtitle: <a href='https://www.caltech.edu/'>PhD Candidate @ Caltech</a>. ML for Neurotech
 
 profile:
   align: right
