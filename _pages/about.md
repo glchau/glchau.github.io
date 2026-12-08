@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='https://www.caltech.edu/'>PhD Candidate @ Caltech</a>. ML for Neurotech
+subtitle: <a href='https://www.caltech.edu/'>PhD Candidate @ Caltech</a>. Representation Learning for Biosignals and Video
 
 profile:
   align: right
