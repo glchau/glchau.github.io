@@ -20,4 +20,8 @@ social: true # includes social icons at the bottom of the page
 
 Hi! I’m Geeling, and I’m passionate about empowering our minds with technology.
 
-I am currently at [Caltech's Computation and Neural Systems](https://www.bbe.caltech.edu/academics/cns) program studying with [Professor Yisong Yue](http://www.yisongyue.com/) to develop new ML techniques that enable robust and useful neurotechnology. I started my academic journey with undergaduate research experiences at [UC San Diego](https://ucsd.edu/), under the generous guidance of Professors [Vikash Gilja](https://neuro.eng.ucsd.edu/bio), [Bradley Voytek](https://voyteklab.com/), and [Virginia de Sa](https://pages.ucsd.edu/~desa/index.html).
+I’m in the final year of my PhD at [Caltech](https://www.bbe.caltech.edu/academics/cns), where I work with [Professor Yisong Yue](http://www.yisongyue.com/). My research focuses on efficient, scalable representation learning for biosignals and video.
+
+These data are challenging to model at scale: differences in electrode layouts change what each input channel represents, while dense spatial and temporal information creates long token sequences. My goal is to turn advances in neural signal modeling and video understanding into technology that enhances our minds and bodies.
+
+I was fortunate to begin my research journey at [UC San Diego](https://ucsd.edu/), working with Professors [Vikash Gilja](https://neuro.eng.ucsd.edu/bio), [Virginia de Sa](https://pages.ucsd.edu/~desa/index.html), and [Bradley Voytek](https://voyteklab.com/).
